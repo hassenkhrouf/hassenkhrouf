@@ -1,11 +1,5 @@
-<!-- Banner: upload assets/banner.png to this repo, then uncomment the block below. -->
-
-<!-- <p align="center"><img src="./assets/banner.png" alt="Hassen Khrouf — Full-Stack Developer" width="100%" /></p> -->
-
-<h1 align="center">Hassen Khrouf</h1>
-
 <p align="center">
-  <strong>Full-Stack Developer</strong> · React · Next.js · Angular · Node.js · Spring Boot
+  <img src="./assets/banner.png" alt="Hassen Khrouf — full-stack developer, Spring Boot, Angular, React, Next.js" width="100%" />
 </p>
 
 <p align="center">
@@ -15,82 +9,88 @@
   <img src="https://img.shields.io/badge/Open_to_work-2EA043?style=flat-square" alt="Open to work" />
 </p>
 
-I build production-ready web applications with a focus on clean architecture, SEO, and reliable deployment. Based in **Tunis, Tunisia** — open to full-stack roles and freelance work.
+I build full-stack applications end to end — the PostgreSQL schema, the service
+layer that enforces the rules, the Angular or React screen that makes it
+obvious, and the CI that keeps it honest. Based in **Tunis, Tunisia**; I work
+remotely with teams across time zones.
+
+Most of my recent work is Java and TypeScript. Before that: three years building
+production Bubble applications in Riyadh, and a year writing Solidity for a
+crowdfunding dApp on Flare.
 
 ---
 
-## Tech stack
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://banking-system-weld.vercel.app"><img src="./assets/banking.jpg" alt="Northstar Bank sign-in screen" width="100%" /></a>
+<h3>Northstar Bank</h3>
+<p><strong>Spring Boot · Angular 21 · PostgreSQL</strong></p>
+<p>Accounts, deposits, withdrawals and transfers, with the rules enforced on the server: insufficient funds, frozen and closed accounts, ownership checks. JWT security, Docker Compose, <strong>38 tests</strong> (JUnit + Mockito, Angular) on CI.</p>
+<p><a href="https://banking-system-weld.vercel.app">Live demo</a> · <a href="https://github.com/hassenkhrouf/banking-system">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://kids-book-explorer-frontend.vercel.app"><img src="./assets/kids-book.jpg" alt="Kids Book Explorer home screen" width="100%" /></a>
+<h3>Kids Book Explorer</h3>
+<p><strong>Angular · TypeScript · Playwright</strong></p>
+<p>Search, category filters and a paginated reader, with a bundled catalogue that takes over when the API is unavailable so the demo never breaks. <strong>25 unit + 7 end-to-end tests</strong> running against the production build.</p>
+<p><a href="https://kids-book-explorer-frontend.vercel.app">Live demo</a> · <a href="https://github.com/hassenkhrouf/kids-book-explorer-frontend">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://react-admin-dashboard-seven-psi.vercel.app"><img src="./assets/react-admin.jpg" alt="Admin dashboard with charts and data tables" width="100%" /></a>
+<h3>Admin Dashboard</h3>
+<p><strong>React · Material UI · Nivo</strong></p>
+<p>Analytics dashboard with charts, sortable tables, a calendar and a dark theme that is designed rather than inverted. Built as a reusable component set.</p>
+<p><a href="https://react-admin-dashboard-seven-psi.vercel.app">Live demo</a> · <a href="https://github.com/hassenkhrouf/React-Admin-Dashboard">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://shop-art-project.vercel.app"><img src="./assets/shop-art.jpg" alt="Digital art storefront" width="100%" /></a>
+<h3>Shop Art</h3>
+<p><strong>React · Firebase</strong></p>
+<p>Digital art storefront with Firebase authentication, a cart and an admin area for adding work without touching the code.</p>
+<p><a href="https://shop-art-project.vercel.app">Live demo</a> · <a href="https://github.com/hassenkhrouf/Shop-Art-Project">Source</a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## How I work
+
+- **Tests where a bug costs money.** Service-layer tests around transfers and
+  balances, end-to-end tests around the flows a user actually walks through.
+- **CI from the first commit.** GitHub Actions on every push: install, lint,
+  type-check, test. Three green pipelines behind the projects above.
+- **Boring deployments.** Vercel for the front, Docker and Render for the API,
+  PostgreSQL underneath. Nothing that needs a runbook at 2 a.m.
+- **AI as a tool, not a shortcut.** I use agents to move faster on the parts
+  that are mechanical, and keep the judgement for the parts that are not.
+
+## Toolbox
 
 | | |
 |---|---|
-| **Frontend** | React · Next.js · Angular · TypeScript · Tailwind CSS |
-| **Backend** | Node.js · Express · Spring Boot · REST APIs |
+| **Languages** | Java · TypeScript · JavaScript · SQL · PHP · Dart |
+| **Frontend** | Angular · React · Next.js · Tailwind CSS · Material UI |
+| **Backend** | Spring Boot · Spring Security · Node.js · Express · REST · JWT |
 | **Data** | PostgreSQL · MySQL · MongoDB · Prisma · Firebase |
-| **DevOps** | Docker · GitHub Actions · Vercel · Render |
+| **Delivery** | Docker · GitHub Actions · Vercel · Render · Maven · Git |
+| **Testing** | JUnit · Mockito · Testcontainers · Vitest · Playwright |
+
+## Currently
+
+- Turning the job board into a full case study: test coverage, CI, observability.
+- Going deeper on Spring Boot and PostgreSQL architecture patterns.
+- Writing about what I build.
 
 ---
 
-## Featured projects
-
-### Job Board
-SEO-first job platform with public search, an admin dashboard, and AI-assisted job importing.
-
-- Next.js + PostgreSQL + Prisma
-- Authentication, full CRUD, and admin workflows
-- JSON-LD structured data, sitemap, and canonical URLs
-- Dockerized local database
-
-[Live demo](https://job-board-delta-six.vercel.app) · [Source](https://github.com/hassenkhrouf/job-board)
-
-### Banking System
-Full-stack banking application with authentication and account management.
-
-- Angular 21 frontend, Spring Boot 3.5 backend, PostgreSQL
-- JWT authentication and protected routes
-- Docker Compose setup, deployed frontend and API
-- MIT licensed
-
-[Live demo](https://banking-system-weld.vercel.app/) · [Source](https://github.com/hassenkhrouf/banking-system)
-
-### React Admin Dashboard
-Responsive admin dashboard for managing application data and business workflows.
-
-- React + Vite, Material UI, Nivo charts
-- Data tables, calendar, and reusable components
-- Light and dark themes
-
-[Live demo](https://react-admin-dashboard-seven-psi.vercel.app) · [Source](https://github.com/hassenkhrouf/React-Admin-Dashboard)
-
-### Kids Book Explorer
-Full-stack reading platform for children, split into two repositories.
-
-- Angular standalone components frontend
-- Spring Boot 3 REST API with clean architecture
-- MySQL persistence and JPA
-
-[Frontend](https://github.com/hassenkhrouf/kids-book-explorer-frontend) · [Backend](https://github.com/hassenkhrouf/Kids-Book-Explorer-Backend)
-
-### Flutter Task App
-Small task manager built to explore cross-platform mobile development.
-
-- Add, complete, and delete tasks
-- Flutter with local state management
-- Web build deployed on Vercel
-
-[Live demo](https://flutter-task-app.vercel.app) · [Source](https://github.com/hassenkhrouf/flutter-task-app)
-
----
-
-## What I'm working on
-
-- Hardening the Job Board: tests, CI, and observability
-- Deepening Spring Boot and PostgreSQL architecture patterns
-- Exploring technical writing and open-source contributions
-
----
-
-## Contact
-
-- Portfolio: [portfolio-lovat-nine-74.vercel.app](https://portfolio-lovat-nine-74.vercel.app)
-- LinkedIn: [in/hassenkhrouf](https://www.linkedin.com/in/hassenkhrouf)
-- Email: [hassen.khrouf@gmail.com](mailto:hassen.khrouf@gmail.com)
+<p align="center">
+  <a href="https://portfolio-lovat-nine-74.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/hassenkhrouf">LinkedIn</a> ·
+  <a href="mailto:hassen.khrouf@gmail.com">hassen.khrouf@gmail.com</a>
+</p>
